@@ -56,7 +56,7 @@ curl -s localhost:8080/v1/decide \
 ```
 
 Nothing is deployed by this repository. The three contracts come from
-[keygate-contracts](https://github.com/NexaForgeLabs/keygate#deploying);
+[contracts/](https://github.com/NexaForgeLabs/keygate/tree/main/contracts);
 its README covers the `initialize` / `issue` calls that produce the events this
 service reads.
 
