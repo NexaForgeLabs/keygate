@@ -43,7 +43,7 @@ from the repositories — chosen for what stops the harm, not for what punishes.
 ## Attribution
 
 This code of conduct applies to all keygate repositories
-([keygate-contracts](https://github.com/NexaForgeLabs/keygate),
+([keygate](https://github.com/NexaForgeLabs/keygate),
 [keygate-server](https://github.com/NexaForgeLabs/keygate),
 [keygate-client](https://github.com/NexaForgeLabs/keygate)) and to any
 space where an official representative is acting in that capacity.
