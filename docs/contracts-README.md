@@ -1,4 +1,4 @@
-# keygate-contracts
+# keygate — contracts
 
 [![CI](https://github.com/NexaForgeLabs/keygate/actions/workflows/rust.yml/badge.svg)](https://github.com/NexaForgeLabs/keygate/actions/workflows/rust.yml)
 [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
