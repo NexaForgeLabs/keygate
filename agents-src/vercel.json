@@ -1,0 +1,10 @@
+{
+  "framework": null,
+  "buildCommand": null,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/wallet/index.html"
+    }
+  ]
+}
