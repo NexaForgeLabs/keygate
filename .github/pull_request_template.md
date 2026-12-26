@@ -8,8 +8,8 @@ Check every box that applies, and say what you changed in the other repositories
 in the same pull request (or link the pull request that does):
 
 - [ ] No public function changed (name, arguments, or return type)
-- [ ] No `#[contracterror]` variant added, removed, or renumbered → `CONTRACT_ERRORS` in [keygate-client](https://github.com/NexaForgeLabs/keygate/blob/main/src/errors.ts)
-- [ ] No event emitted differently (name or argument order) → the decode table in [keygate-server](https://github.com/NexaForgeLabs/keygate/blob/main/src/ledger/decoder.ts)
+- [ ] No `#[contracterror]` variant added, removed, or renumbered → `CONTRACT_ERRORS` in [keygate-client](https://github.com/NexaForgeLabs/keygate/blob/main/packages/client/src/errors.ts)
+- [ ] No event emitted differently (name or argument order) → the decode table in [keygate-server](https://github.com/NexaForgeLabs/keygate/blob/main/packages/server/src/ledger/decoder.ts)
 - [ ] No `#[contracttype]` struct field added, removed, or reordered
 - [ ] No `Effect` discriminant touched → `EFFECT_DISCRIMINANT` in keygate-client
 
