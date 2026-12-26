@@ -1,4 +1,4 @@
-# keygate-server
+# keygate — packages/server
 
 [![CI](https://github.com/NexaForgeLabs/keygate/actions/workflows/node.yml/badge.svg)](https://github.com/NexaForgeLabs/keygate/actions/workflows/node.yml)
 [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
@@ -122,10 +122,10 @@ decision was issued for _this_ holder and _this_ amount, and cannot be replayed
 for someone else after passing through a proxy or a CDN.
 
 The same rendering is implemented in
-[keygate-client/src/decision.ts](https://github.com/NexaForgeLabs/keygate/blob/main/src/decision.ts)
+[keygate-client/src/decision.ts](https://github.com/NexaForgeLabs/keygate/blob/main/packages/client/src/decision.ts)
 with WebCrypto instead of `node:crypto`, and the two are pinned against each other
 by fixed test vectors in
-[keygate-client/test/golden.test.ts](https://github.com/NexaForgeLabs/keygate/blob/main/test/golden.test.ts).
+[keygate-client/test/golden.test.ts](https://github.com/NexaForgeLabs/keygate/blob/main/packages/client/test/golden.test.ts).
 A signature produced here verifies there.
 
 ## Configuration
