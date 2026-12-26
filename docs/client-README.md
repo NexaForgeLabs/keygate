@@ -1,4 +1,4 @@
-# keygate-client
+# keygate — packages/client
 
 [![CI](https://github.com/NexaForgeLabs/keygate/actions/workflows/node.yml/badge.svg)](https://github.com/NexaForgeLabs/keygate/actions/workflows/node.yml)
 [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
@@ -25,7 +25,7 @@ The package is not on npm yet. Build it and point at the output, or vendor `src/
 
 ```bash
 git clone https://github.com/NexaForgeLabs/keygate
-cd keygate-client && corepack pnpm install && corepack pnpm build   # → dist/
+cd packages/client && corepack pnpm install && corepack pnpm build   # → dist/
 ```
 
 Requires Node 20+ and `@stellar/stellar-sdk` ^17, which this package declares as
