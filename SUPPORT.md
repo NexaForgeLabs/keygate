@@ -18,7 +18,7 @@ answers become useful to the next person.
 
 ## Which repository
 
-- [keygate-contracts](https://github.com/NexaForgeLabs/keygate) — the
+- [keygate](https://github.com/NexaForgeLabs/keygate) — the
   Soroban contracts. Anything about on-chain behaviour, storage, or an error code.
 - [keygate-server](https://github.com/NexaForgeLabs/keygate) — the
   authorisation service. Anything about the ledger mirror, staleness, `/v1/decide`.
