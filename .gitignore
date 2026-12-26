@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+apps/demo/index.html
+apps/demo/wallet.bundle.js
+apps/demo/send.html
+apps/demo/receive.html
+apps/demo/developers.html
+apps/demo/recovery.html

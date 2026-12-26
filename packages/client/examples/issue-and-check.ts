@@ -9,7 +9,7 @@
  * Setup:
  *
  *   1. Deploy `keygate-core` to testnet and initialize it with an admin key:
- *      https://github.com/TeethakingBuilds/keygate-contracts#deploying
+ *      https://github.com/NexaForgeLabs/keygate#deploying
  *   2. Fund that admin account once, with Friendbot:
  *      https://friendbot.stellar.org/
  *   3. Run it:

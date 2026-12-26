@@ -12,7 +12,7 @@
   "main": "./dist/index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TeethakingBuilds/keygate-server.git"
+    "url": "git+https://github.com/NexaForgeLabs/keygate.git"
   },
   "author": "keygate contributors",
   "keywords": [

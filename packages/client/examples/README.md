@@ -11,7 +11,7 @@ back with `hasAccess` and `grant`, revokes it, and shows `hasAccess` is now
 
 1. **Deploy `keygate-core` to testnet** and initialize it with an admin key.
    Follow the deploy section of the contracts repository:
-   https://github.com/TeethakingBuilds/keygate-contracts#deploying
+   https://github.com/NexaForgeLabs/keygate#deploying
 2. **Fund the admin account once**, with Friendbot:
    https://friendbot.stellar.org/
    Paste the admin's `G…` address there. The holder in this example is
