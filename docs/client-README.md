@@ -393,7 +393,7 @@ thresholds (80% lines and functions, 75% branches) are enforced by
 
 | In this repository                          | Mirrors                                                                                                | Notes                                                                  |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| `CONTRACT_ERRORS` in `errors.ts`            | `#[contracterror]` enums in [keygate-contracts](https://github.com/NexaForgeLabs/keygate) | keyed by role; change both together                                    |
+| `CONTRACT_ERRORS` in `errors.ts`            | `#[contracterror]` enums in [contracts/](https://github.com/NexaForgeLabs/keygate/tree/main/contracts) | keyed by role; change both together                                    |
 | builders in `calls.ts`                      | the contracts' public functions                                                                        | one builder per entry point                                            |
 | `canonicalDecision` in `decision.ts`        | `keygate-server/src/http/signing.ts`                                                                   | byte-identical, pinned by `test/golden.test.ts`                        |
 | `Decision`, `DecisionRequest` in `types.ts` | `/v1/decide`'s body, and `DenialReason`                                                                | `reason` is `string` here so an older client still parses a new reason |
