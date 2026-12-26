@@ -1,4 +1,4 @@
-# --- keygate-contracts -------------------------------------------------------
+# --- keygate contracts -------------------------------------------------------
 # Common tasks. CI runs the same commands, so `make check` should be a proxy
 # for what a pull request will hit.
 
