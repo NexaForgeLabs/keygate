@@ -1,4 +1,4 @@
-# Contributing to keygate-contracts
+# Contributing to keygate
 
 ## Setup
 
@@ -44,9 +44,9 @@ deployment stops matching its own SDK:
 
 | In this repository | Mirrored in | As |
 | --- | --- | --- |
-| `#[contracterror]` codes | [keygate-client/src/errors.ts](https://github.com/NexaForgeLabs/keygate/blob/main/src/errors.ts) | `CONTRACT_ERRORS`, per contract role |
-| event names and their argument order | [keygate-server/src/ledger/decoder.ts](https://github.com/NexaForgeLabs/keygate/blob/main/src/ledger/decoder.ts) | the decode table for the ledger mirror |
-| function names and argument types | [keygate-client/src/calls.ts](https://github.com/NexaForgeLabs/keygate/blob/main/src/calls.ts) | one builder per public function |
+| `#[contracterror]` codes | [keygate-client/src/errors.ts](https://github.com/NexaForgeLabs/keygate/blob/main/packages/client/src/errors.ts) | `CONTRACT_ERRORS`, per contract role |
+| event names and their argument order | [keygate-server/src/ledger/decoder.ts](https://github.com/NexaForgeLabs/keygate/blob/main/packages/server/src/ledger/decoder.ts) | the decode table for the ledger mirror |
+| function names and argument types | [keygate-client/src/calls.ts](https://github.com/NexaForgeLabs/keygate/blob/main/packages/client/src/calls.ts) | one builder per public function |
 
 `CONTRACT_ERRORS` is keyed by role because the same number means different things
 in different contracts — code `3` is `Paused` in the registry and `NotConfigured`
