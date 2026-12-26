@@ -6,7 +6,7 @@
  * `NotConfigured` in the breaker. So a code is only interpretable together with
  * the role it came from, which is why every error here carries both.
  *
- * These tables are the mirror image of the enums in `keygate-contracts`; adding
+ * These tables are the mirror image of the enums in `contracts/`; adding
  * a variant there without a line here leaves the number to be reported as
  * `unknown` rather than silently mislabelled.
  */
