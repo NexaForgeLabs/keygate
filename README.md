@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/keygate-logo.png" alt="Keygate" width="320" />
+</p>
+
 # Keygate Wallet
 
 **Give your AI agent a wallet it cannot overspend.**
